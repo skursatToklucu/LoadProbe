@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: loadprobe
+spec:
+  type: ClusterIP
+  selector:
+    app: loadprobe
+  ports:
+    - port: 80
+      targetPort: 8080

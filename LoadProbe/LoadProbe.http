@@ -1,0 +1,6 @@
+@LoadProbe_HostAddress = http://localhost:5183
+
+GET {{LoadProbe_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoadProbe", "LoadProbe\LoadProbe.csproj", "{9831545D-00BB-4DD9-8BBB-92B239308FD3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+		prometheus.yml = prometheus.yml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Deploy", "Deploy", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{938E3860-8AE9-4ED4-B74A-D6E7033BCEEC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k6", "k6", "{FF8DFC45-530D-43F7-ACA4-460031DF5AB8}"
+	ProjectSection(SolutionItems) = preProject
+		smoke.js = smoke.js
+		soak.js = soak.js
+		spike.js = spike.js
+		stress.js = stress.js
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{8FE6CAB2-0661-426A-AC89-21EF42F96356}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "base", "base", "{20F53C24-77ED-48B5-91FE-5BF491BC20B0}"
+	ProjectSection(SolutionItems) = preProject
+		configmap.yml = configmap.yml
+		deployment.yml = deployment.yml
+		hpa.yml = hpa.yml
+		ingress.yml = ingress.yml
+		service.yml = service.yml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "overlays", "overlays", "{5AB8B36F-324D-4980-A403-69004555AB08}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dev", "dev", "{47BAC62E-2AD5-4C5A-8496-26E803619F92}"
+	ProjectSection(SolutionItems) = preProject
+		customization.yml = customization.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9831545D-00BB-4DD9-8BBB-92B239308FD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9831545D-00BB-4DD9-8BBB-92B239308FD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9831545D-00BB-4DD9-8BBB-92B239308FD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9831545D-00BB-4DD9-8BBB-92B239308FD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FF8DFC45-530D-43F7-ACA4-460031DF5AB8} = {938E3860-8AE9-4ED4-B74A-D6E7033BCEEC}
+		{8FE6CAB2-0661-426A-AC89-21EF42F96356} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{20F53C24-77ED-48B5-91FE-5BF491BC20B0} = {8FE6CAB2-0661-426A-AC89-21EF42F96356}
+		{5AB8B36F-324D-4980-A403-69004555AB08} = {8FE6CAB2-0661-426A-AC89-21EF42F96356}
+		{47BAC62E-2AD5-4C5A-8496-26E803619F92} = {5AB8B36F-324D-4980-A403-69004555AB08}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {73E873C0-374C-4722-976A-DADCC5CD12E7}
+	EndGlobalSection
+EndGlobal
